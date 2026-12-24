@@ -1,7 +1,7 @@
-var C = 'examPulse-v56';
+var C = 'examPulse-v60';
 var HEAVY = ['./pdf_min.js', './pdf_worker_min.js', './tesseract.min.js', './worker.min.js', './tesseract-core-simd.wasm.js', './tesseract-core.wasm.js', './ben.traineddata', './eng.traineddata'];
 function warm() { return caches.open(C).then(function (c) { return Promise.all(HEAVY.map(function (u) { return c.match(u).then(function (m) { return m || c.add(u).catch(function () {}); }); })); }); }
-var CORE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './book.html', './jobs.html', './map.html'];
+var CORE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './book.html', './jobs.html', './map.html', './news.html', './backup.html', './library.html'];
 
 self.addEventListener('install', function (e) {
   self.skipWaiting();
